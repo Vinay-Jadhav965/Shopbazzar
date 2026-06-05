@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopBazzar - Professional eCommerce Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center space-x-8">
+                    <h1 class="text-2xl font-bold text-blue-600">ShopBazzar</h1>
+                    <nav class="hidden md:flex space-x-6">
+                        <a href="#" class="text-gray-700 hover:text-blue-600">Home</a>
+                        <a href="#" class="text-gray-700 hover:text-blue-600">Categories</a>
+                        <a href="#" class="text-gray-700 hover:text-blue-600">Deals</a>
+                        <a href="#" class="text-gray-700 hover:text-blue-600">Account</a>
+                    </nav>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <div class="relative">
+                        <input type="text" placeholder="Search products..." class="pl-10 pr-4 py-2 border rounded-lg w-64">
+                        <i class="fas fa-search absolute left-3 top-3 text-gray-400"></i>
+                    </div>
+                    <button class="relative">
+                        <i class="fas fa-shopping-cart text-gray-700 text-xl"></i>
+                        <span class="absolute -top-2 -right-2 bg-red-500 text-white rounded-full w-5 h-5 text-xs flex items-center justify-center">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-blue-600 to-purple-600 text-white py-16">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0">
+                    <h2 class="text-4xl font-bold mb-4">Big Sale Event</h2>
+                    <p class="text-xl mb-6">Get up to 50% off on selected items</p>
+                    <button class="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100">Shop Now</button>
+                </div>
+                <div class="md:w-1/2">
+                    <div class="bg-white/10 backdrop-blur-sm rounded-lg p-8 text-center">
+                        <div class="text-3xl font-bold mb-2">Flash Sale</div>
+                        <div class="text-lg">Ends in:</div>
+                        <div class="flex justify-center space-x-4 mt-4">
+                            <div class="bg-white/20 rounded px-4 py-2">
+                                <div class="text-2xl font-bold">02</div>
+                                <div class="text-sm">Hours</div>
+                            </div>
+                            <div class="bg-white/20 rounded px-4 py-2">
+                                <div class="text-2xl font-bold">45</div>
+                                <div class="text-sm">Minutes</div>
+                            </div>
+                            <div class="bg-white/20 rounded px-4 py-2">
+                                <div class="text-2xl font-bold">30</div>
+                                <div class="text-sm">Seconds</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="py-12">
+        <div class="container mx-auto px-4">
+            <h3 class="text-2xl font-bold mb-8">Shop by Category</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                <div class="bg-white rounded-lg p-6 text-center hover:shadow-lg transition cursor-pointer">
+                    <div class="text-4xl mb-3">📱</div>
+                    <div class="font-semibold">Electronics</div>
+                </div>
+                <div class="bg-white rounded-lg p-6 text-center hover:shadow-lg transition cursor-pointer">
+                    <div class="text-4xl mb-3">👕</div>
+                    <div class="font-semibold">Fashion</div>
+                </div>
+                <div class="bg-white rounded-lg p-6 text-center hover:shadow-lg transition cursor-pointer">
+                    <div class="text-4xl mb-3">🏠</div>
+                    <div class="font-semibold">Home</div>
+                </div>
+                <div class="bg-white rounded-lg p-6 text-center hover:shadow-lg transition cursor-pointer">
+                    <div class="text-4xl mb-3">💄</div>
+                    <div class="font-semibold">Beauty</div>
+                </div>
+                <div class="bg-white rounded-lg p-6 text-center hover:shadow-lg transition cursor-pointer">
+                    <div class="text-4xl mb-3">⚽</div>
+                    <div class="font-semibold">Sports</div>
+                </div>
+                <div class="bg-white rounded-lg p-6 text-center hover:shadow-lg transition cursor-pointer">
+                    <div class="text-4xl mb-3">📚</div>
+                    <div class="font-semibold">Books</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <h3 class="text-2xl font-bold mb-8">Featured Products</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <div class="border rounded-lg overflow-hidden hover:shadow-lg transition">
+                    <div class="h-48 bg-gray-200 flex items-center justify-center">
+                        <div class="text-6xl">📱</div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-semibold mb-2">Smartphone Pro</h4>
+                        <div class="flex items-center mb-2">
+                            <div class="text-yellow-400">★★★★★</div>
+                            <span class="text-sm text-gray-500 ml-2">(245)</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xl font-bold text-blue-600">$699</span>
+                            <button class="bg-blue-600 text-white px-3 py-1 rounded hover:bg-blue-700">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="border rounded-lg overflow-hidden hover:shadow-lg transition">
+                    <div class="h-48 bg-gray-200 flex items-center justify-center">
+                        <div class="text-6xl">💻</div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-semibold mb-2">Laptop Ultra</h4>
+                        <div class="flex items-center mb-2">
+                            <div class="text-yellow-400">★★★★☆</div>
+                            <span class="text-sm text-gray-500 ml-2">(189)</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xl font-bold text-blue-600">$1299</span>
+                            <button class="bg-blue-600 text-white px-3 py-1 rounded hover:bg-blue-700">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="border rounded-lg overflow-hidden hover:shadow-lg transition">
+                    <div class="h-48 bg-gray-200 flex items-center justify-center">
+                        <div class="text-6xl">🎧</div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-semibold mb-2">Wireless Headphones</h4>
+                        <div class="flex items-center mb-2">
+                            <div class="text-yellow-400">★★★★★</div>
+                            <span class="text-sm text-gray-500 ml-2">(412)</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xl font-bold text-blue-600">$199</span>
+                            <button class="bg-blue-600 text-white px-3 py-1 rounded hover:bg-blue-700">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="border rounded-lg overflow-hidden hover:shadow-lg transition">
+                    <div class="h-48 bg-gray-200 flex items-center justify-center">
+                        <div class="text-6xl">⌚</div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-semibold mb-2">Smart Watch</h4>
+                        <div class="flex items-center mb-2">
+                            <div class="text-yellow-400">★★★★☆</div>
+                            <span class="text-sm text-gray-500 ml-2">(156)</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xl font-bold text-blue-600">$349</span>
+                            <button class="bg-blue-600 text-white px-3 py-1 rounded hover:bg-blue-700">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h4 class="text-xl font-bold mb-4">ShopBazzar</h4>
+                    <p class="text-gray-400">Your trusted online shopping destination for quality products.</p>
+                </div>
+                <div>
+                    <h5 class="font-semibold mb-4">Quick Links</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white">About Us</a></li>
+                        <li><a href="#" class="hover:text-white">Contact</a></li>
+                        <li><a href="#" class="hover:text-white">FAQs</a></li>
+                        <li><a href="#" class="hover:text-white">Shipping Info</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-semibold mb-4">Customer Service</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white">Track Order</a></li>
+                        <li><a href="#" class="hover:text-white">Returns</a></li>
+                        <li><a href="#" class="hover:text-white">Warranty</a></li>
+                        <li><a href="#" class="hover:text-white">Support</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-semibold mb-4">Connect</h5>
+                    <div class="flex space-x-4 mb-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-facebook text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-twitter text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-instagram text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-linkedin text-xl"></i></a>
+                    </div>
+                    <p class="text-gray-400">Subscribe to our newsletter for exclusive deals!</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 ShopBazzar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple cart functionality
+        let cartCount = 0;
+        document.querySelectorAll('button').forEach(button => {
+            if (button.textContent.includes('Add to Cart')) {
+                button.addEventListener('click', () => {
+                    cartCount++;
+                    document.querySelector('.bg-red-500').textContent = cartCount;
+                    alert('Product added to cart!');
+                });
+            }
+        });
+
+        // Countdown timer
+        function updateCountdown() {
+            const countdown = document.querySelector('.text-2xl.font-bold');
+            if (countdown) {
+                // Simple countdown logic
+                const now = new Date();
+                const endTime = new Date();
+                endTime.setHours(endTime.getHours() + 2);
+                endTime.setMinutes(45);
+                endTime.setSeconds(30);
+                
+                const diff = endTime - now;
+                const hours = Math.floor(diff / (1000 * 60 * 60));
+                const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+                
+                // Update countdown display
+                const countdownElements = document.querySelectorAll('.text-2xl.font-bold');
+                if (countdownElements.length >= 3) {
+                    countdownElements[0].textContent = String(hours).padStart(2, '0');
+                    countdownElements[1].textContent = String(minutes).padStart(2, '0');
+                    countdownElements[2].textContent = String(seconds).padStart(2, '0');
+                }
+            }
+        }
+        
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+    </script>
+</body>
+</html>
